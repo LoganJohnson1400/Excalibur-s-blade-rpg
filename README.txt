@@ -5,7 +5,7 @@ story, and gameplay vision of Excalibur's Blade.
 
 ## Live Website
 
-[Visit Excalibur's Blade](YOUR-GITHUB-PAGES-URL)
+[Visit Excalibur's Blade](https://github.com/LoganJohnson1400/Excalibur-s-blade-rpg)
 
 ## Documentation
 
